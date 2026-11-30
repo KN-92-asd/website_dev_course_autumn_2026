@@ -14,6 +14,7 @@
     border-radius: 5px;
     text-decoration: none;
     margin: 5px;
+    box-shadow: 5px 5px 15px gray;
 }
 
     .button:hover {
@@ -31,6 +32,7 @@
     text-align: center;
     background-color: #f0f0f0;
     border: 1px solid #ccc;
+    box-shadow: 5px 5px 15px gray;
     }
 
     h2 {
@@ -52,6 +54,28 @@
         left: 0;
         top: 0;
         color: rgb(8, 5, 5);
+      }
+
+      .filter-image {
+        size: 50%;
+        filter: grayscale(100%);
+        transition: filter 0.3s ease;
+      }
+      
+      .filter-image:hover {
+        filter: grayscale(0%);
+      }
+      img {
+        width: auto;
+        height: 200px;
+        border-radius: 5px;
+        border: 3px solid darkblue;
+        box-shadow: 5px 5px 15px gray;
+      }
+      video {
+        border-radius: 5px;
+        border: 8px solid darkblue;
+        box-shadow: 5px 5px 15px gray;
       }
 
     </style>
@@ -92,8 +116,9 @@
     <div class="content-box">
     <h2>Unnamed Project</h2>
     <p>After playing around with 3D, i had a thought about making a 2D game</p>
-    <video width="640" controls><source src="Video4.mp4" type="video/mp4">
-    </video>
+    <img src="Image1.png" alt="Sample Image" class="filter-image">
+    <img src="Image2.png" alt="Sample Image" class="filter-image">
+    <img src="Image3.png" alt="Sample Image" class="filter-image">
     <blockquote class="quote">
         The buildings in the background are a stand in asset that i aim to replace with my own.
       </blockquote>
